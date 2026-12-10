@@ -1,0 +1,11 @@
+/*!
+    \qmlmodule te_plg_framework_navigation_internal
+    \title Navigation Plugin QML Internals
+    \brief QDoc grouping for implementation components shipped with the navigation plugin.
+    \internal
+
+    The module name is used only to group QDoc topics. It is not a QML import
+    URI. Applications configure navigation through the plugin's Python API and
+    load its wrapper; the QML components documented here are implementation
+    details, not a separately supported construction API.
+*/

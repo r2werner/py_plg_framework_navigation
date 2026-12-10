@@ -1,2 +1,3 @@
+2026-12-10 | Document internal navigation group QML component
 2026-12-10 | Use version.py for navigation package version
 2026-12-10 | Add nested QML navigation plugin
