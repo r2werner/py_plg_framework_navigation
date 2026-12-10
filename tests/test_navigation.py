@@ -4,12 +4,19 @@ import pytest
 
 from te_framework import CustomPaths
 from te_plg_framework_navigation import (
+    __version__,
     NavigationConfig,
     NavigationGroup,
     NavigationPage,
     navigation_wrapper_path,
 )
 from te_plg_framework_navigation.navigation import resolve_navigation
+
+
+def test_package_version_is_exported_and_matches_metadata():
+    from importlib.metadata import version
+
+    assert __version__ == version("te-plg-framework-navigation")
 
 
 @pytest.mark.parametrize("explicit", [False, True])

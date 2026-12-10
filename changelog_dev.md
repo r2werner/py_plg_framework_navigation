@@ -4,6 +4,7 @@
 
 ### Added
 
+- Add a single version source in `version.py` for package metadata and imports.
 - Add configuration-driven nested navigation with horizontal and vertical tab
   groups.
 - Use the resolved application Home QML page as the first navigation page.

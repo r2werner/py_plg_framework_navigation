@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "te-plg-framework-navigation"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Nested QML page navigation for te-framework"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -15,6 +15,9 @@ navigation = "te_plg_framework_navigation.plugin:NavigationPlugin"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.dynamic]
+version = {attr = "te_plg_framework_navigation.version.__version__"}
 
 [tool.setuptools.package-data]
 te_plg_framework_navigation = ["qml/*.qml"]
