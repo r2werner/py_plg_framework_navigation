@@ -1,0 +1,66 @@
+{
+    "version": "0.0.0",
+    "python_version": [       
+        "3.11"
+    ],
+    "assemblies": {
+        "dev": [
+            "dev",
+            "devextras",
+            "pylint",
+            "mypy",
+            "fmt",
+            "build",
+            "buildextras",
+            "pytest",
+            "runtime",
+            "pysideprod"
+        ],
+        "runtime": [
+            "runtime",
+            "pysideprod",
+            "pyside6x"
+        ],
+        "releaseuniversal": [
+            "runtime",
+            "pysideprod"
+        ],
+        "dev6x": [
+            "runtime",
+            "pyside6x",
+            "build"
+        ]
+    },
+    "groups": {
+        "runtime": [
+            "te-framework",
+            "types-python-dateutil",
+            "python-dateutil"           
+        ],
+        "dev": [],
+        "pysideprod": [
+            "pyside6>=6.8,<6.9"
+        ],
+        "pyside6x": [
+            "pyside6<6.11"
+        ],
+        "build": [
+            "build",
+            "setuptools",
+             "wheel",
+            "colorama"
+        ],
+        "pylint": [            
+            "pylint;python_version >= '3.10'"
+        ],
+        "pytest": [            
+            "pytest;python_version >= '3.10'",
+            "pytest-xdist"
+        ],
+        "mypy": [            
+            "mypy!=1.20;python_version >= '3.10'"
+        ]
+    },
+    "sets": {},
+    "exclude_sets": []
+}
